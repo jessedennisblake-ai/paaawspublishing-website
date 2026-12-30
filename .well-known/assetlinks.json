@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uk.co.paaawspublishing.pawbodraco",
+      "sha256_cert_fingerprints": [
+        "89:81:79:97:A0:30:EA:2E:A7:D9:E0:E6:95:7E:11:18:BB:74:D4:CC:E9:EA:86:1C:0B:35:86:9F:9C:8C:39:E6",
+        "EE:DF:DE:E2:5D:DE:3A:E4:86:19:4A:BF:C5:34:B4:37:85:45:FA:DF:58:2E:1E:4A:F3:56:FB:CC:3B:C7:16:7C",
+        "88:C6:FF:66:64:99:A0:50:27:EB:7E:51:DA:20:F8:E7:AF:28:CF:AE:F6:C4:C9:97:BC:73:0B:EF:0D:3B:5E:A9"
+      ]
+    }
+  }
+]
